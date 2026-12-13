@@ -1,6 +1,6 @@
 # security-headers — CSP, HSTS, COOP/COEP, permissions-policy
 
-> Part of the [Argus](../README.md) security family.
+> Part of the [Argus](https://github.com/Argus-Lib) security family.
 
 A declarative builder for HTTP security headers, plus middleware. Every language
 produces identical header maps from the shared [`spec/vectors`](spec/vectors).
